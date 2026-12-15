@@ -13,7 +13,10 @@ Herramientas de diseño organizativo y de producto pensadas para usarse en una s
 - **[unfix-organization-designer](https://github.com/PacoCacheda/unfix-organization-designer)** — Diseñador visual de organizaciones sobre el modelo unFIX de Jurgen Appelo.
 - **[safe-org-blueprint-designer](https://github.com/PacoCacheda/safe-org-blueprint-designer)** — Diseñador visual de estructuras organizativas bajo Scaled Agile Framework (SAFe 6.0).
 - **[idea-forge](https://github.com/PacoCacheda/idea-forge)** — Pipeline para someter una idea de producto a un stress-test adversarial antes de invertir en construirla. Devuelve un backlog de validación, no una decisión.
-- **[PULSE-Framework](https://github.com/PacoCacheda/PULSE-Framework)** — Marco para construir sistemas de agentes de IA que razonan sobre el estado real del dominio para guiar su propia ejecución y evolución.
+
+Y un proyecto personal en el que aplico el mismo método a un aparato de casa:
+
+- **[android-tv-home](https://github.com/PacoCacheda/android-tv-home)** — Rediseño de la pantalla de inicio de un televisor Android: sin publicidad, medido antes y después, y reversible.
 
 ### En qué trabajo
 
@@ -44,7 +47,10 @@ Organization and product design tools, built to be used in a real session with a
 - **[unfix-organization-designer](https://github.com/PacoCacheda/unfix-organization-designer)** — Visual organization designer built on Jurgen Appelo's unFIX model.
 - **[safe-org-blueprint-designer](https://github.com/PacoCacheda/safe-org-blueprint-designer)** — Visual designer for organizational structures under the Scaled Agile Framework (SAFe 6.0).
 - **[idea-forge](https://github.com/PacoCacheda/idea-forge)** — A pipeline that puts a product idea through an adversarial stress test before you invest in building it. It returns a validation backlog, not a decision.
-- **[PULSE-Framework](https://github.com/PacoCacheda/PULSE-Framework)** — A framework for building AI agent systems that reason over the real state of the domain to guide their own execution and evolution.
+
+And a personal project where I apply the same method to a device at home:
+
+- **[android-tv-home](https://github.com/PacoCacheda/android-tv-home)** — A redesigned home screen for an Android TV box: no ads, measured before and after, and reversible.
 
 ### What I work on
 
