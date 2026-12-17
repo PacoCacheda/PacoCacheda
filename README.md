@@ -14,9 +14,10 @@ Herramientas de diseño organizativo y de producto pensadas para usarse en una s
 - **[safe-org-blueprint-designer](https://github.com/PacoCacheda/safe-org-blueprint-designer)** — Diseñador visual de estructuras organizativas bajo Scaled Agile Framework (SAFe 6.0).
 - **[idea-forge](https://github.com/PacoCacheda/idea-forge)** — Pipeline para someter una idea de producto a un stress-test adversarial antes de invertir en construirla. Devuelve un backlog de validación, no una decisión.
 
-Y un proyecto personal en el que aplico el mismo método a un aparato de casa:
+Y dos proyectos personales en los que aplico el mismo método en casa:
 
 - **[android-tv-home](https://github.com/PacoCacheda/android-tv-home)** — Rediseño de la pantalla de inicio de un televisor Android: sin publicidad, medido antes y después, y reversible.
+- **[juegos-en-familia](https://github.com/PacoCacheda/juegos-en-familia)** — Juegos para la tele con el móvil o la tableta como mando, y un fotomatón. Sin cuentas ni anuncios: nada sale de la wifi de casa.
 
 ### En qué trabajo
 
@@ -48,9 +49,10 @@ Organization and product design tools, built to be used in a real session with a
 - **[safe-org-blueprint-designer](https://github.com/PacoCacheda/safe-org-blueprint-designer)** — Visual designer for organizational structures under the Scaled Agile Framework (SAFe 6.0).
 - **[idea-forge](https://github.com/PacoCacheda/idea-forge)** — A pipeline that puts a product idea through an adversarial stress test before you invest in building it. It returns a validation backlog, not a decision.
 
-And a personal project where I apply the same method to a device at home:
+And two personal projects where I apply the same method at home:
 
 - **[android-tv-home](https://github.com/PacoCacheda/android-tv-home)** — A redesigned home screen for an Android TV box: no ads, measured before and after, and reversible.
+- **[juegos-en-familia](https://github.com/PacoCacheda/juegos-en-familia)** — TV games that use a phone or tablet as the controller, plus a photo booth. No accounts, no ads: nothing leaves the home Wi-Fi.
 
 ### What I work on
 
@@ -62,3 +64,5 @@ And a personal project where I apply the same method to a device at home:
 [**pacocacheda.com**](https://pacocacheda.com) · [LinkedIn](https://www.linkedin.com/in/pacocacheda/) · Madrid, Spain
 
 </details>
+
+<a href="https://pacocacheda.com/kchda.html"><picture><source media="(prefers-color-scheme: dark)" srcset="kchda-oscuro.svg"><img src="kchda-claro.svg" alt="KCHDA" height="26"></picture></a>
